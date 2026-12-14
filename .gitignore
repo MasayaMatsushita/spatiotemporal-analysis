@@ -34,3 +34,12 @@ Thumbs.db
 *.7z
 *.tar
 *.gz
+
+# Jekyll（ローカル確認用）
+Gemfile
+Gemfile.lock
+.bundle/
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
