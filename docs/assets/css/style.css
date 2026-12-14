@@ -131,3 +131,19 @@ mjx-container {
 .card a:hover {
   text-decoration: underline;
 }
+
+/* ====== 前年度アーカイブの案内帯 ====== */
+.archive-banner {
+  background: #fff4e5;
+  border: 1px solid #f0b46a;
+  border-left: 6px solid #e8912d;
+  border-radius: 4px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  color: #5a3b12;
+}
+.archive-banner a {
+  color: #b35c00;
+  font-weight: 600;
+}
