@@ -15,10 +15,10 @@ kramdown:
 include:
   - assets/css/style.css
 
-# 2025年度版アーカイブ（docs/2025/ 以下）：noindex と案内帯を付ける
+# 2026年度版アーカイブ（docs/2026/ 以下）：noindex と案内帯を付ける
 defaults:
   - scope:
-      path: "2025"
+      path: "2026"
     values:
       archive: true
-      archive_year: 2025
+      archive_year: 2026

@@ -1,8 +1,8 @@
 ---
 layout: default
-title: 時空間解析（2025年度版）
+title: 時空間解析（2026年度版）
 archive: true
-archive_year: 2025
+archive_year: 2026
 ---
 
 # 時空間解析

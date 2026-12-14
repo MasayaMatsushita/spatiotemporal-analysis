@@ -5,6 +5,6 @@
   ],
 
   "files.readonlyInclude": {
-    "docs/2025/**": true
+    "docs/2026/**": true
   }
 }
