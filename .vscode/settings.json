@@ -2,5 +2,9 @@
   "cSpell.words": [
     "EPSG",
     "QGIS"
-  ]
+  ],
+
+  "files.readonlyInclude": {
+    "docs/2025/**": true
+  }
 }
